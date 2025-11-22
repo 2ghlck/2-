@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>주효승 — 영상편집 포트폴리오</title>
+  <meta name="description" content="주효승의 영상편집 포트폴리오 — 컷편집, 색보정, 모션그래픽">
+  <style>
+    :root{--bg:#0f0f12;--card:#111216;--accent:#11a8ff;--text:#e9eef6}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter, system-ui, -apple-system, 'Noto Sans KR', sans-serif;background:var(--bg);color:var(--text);line-height:1.4}
+    header{padding:28px 32px;display:flex;justify-content:space-between;align-items:center}
+    .brand{font-weight:700;letter-spacing:0.4px}
+    nav a{color:var(--text);text-decoration:none;margin-left:18px;font-size:14px;opacity:0.8}
+    .hero{padding:40px 32px;display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center}
+    .hero h1{font-size:clamp(24px,5vw,40px);margin:0 0 12px}
+    .hero p{margin:0 0 18px;color:rgba(233,238,246,0.85)}
+    .cta{display:inline-block;padding:10px 16px;border-radius:8px;background:var(--accent);color:#04121a;text-decoration:none;font-weight:600}
+    .video-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);border-radius:12px;padding:10px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;padding:32px}
+    .thumb{background:var(--card);padding:12px;border-radius:10px;overflow:hidden}
+    .thumb video{width:100%;height:140px;object-fit:cover;border-radius:8px;background:#000}
+    .meta{padding-top:8px;font-size:13px}
+    footer{padding:28px 32px;border-top:1px solid rgba(255,255,255,0.03);color:rgba(233,238,246,0.7)}
+    @media (max-width:880px){.hero{grid-template-columns:1fr;}.hero + .video-card{order:2}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">주효승 • 영상편집</div>
+    <nav>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h1>짧고 강하게, 이야기를 자르는 편집.</h1>
+        <p>컷편집 · 색보정 · 모션그래픽을 통한 임팩트 전달을 목표로 합니다. 아래에서 대표 작업을 확인하세요.</p>
+        <a class="cta" href="#portfolio">작업 보러가기</a>
+      </div>
+
+      <div class="video-card">
+        <!-- 대표 영상: 로컬 파일 대신 유튜브 임베드로 교체 가능 -->
+        <video src="sample.mp4" controls muted playsinline></video>
+      </div>
+    </section>
+
+    <section id="portfolio" class="grid">
+      <!-- 반복되는 썸네일 블록: video 태그의 src를 프로젝트 파일로 변경 -->
+      <article class="thumb">
+        <video src="sample1.mp4" muted playsinline loop></video>
+        <div class="meta"><strong>프로젝트 A</strong><div>컷편집 · 00:30</div></div>
+      </article>
+
+      <article class="thumb">
+        <video src="sample2.mp4" muted playsinline loop></video>
+        <div class="meta"><strong>프로젝트 B</strong><div>색보정 · 01:20</div></div>
+      </article>
+
+      <!-- 추가 썸네일들 -->
+    </section>
+
+    <section id="about" style="padding:0 32px 32px">
+      <h3>About</h3>
+      <p>도구: Premiere Pro / After Effects / DaVinci Resolve · 연락: <a href="mailto:you@example.com">you@example.com</a></p>
+    </section>
+  </main>
+
+  <footer id="contact">
+    © 2025 주효승 — 이메일: you@example.com · 인스타: @yourhandle
+  </footer>
+</body>
+</html>
